@@ -1,4 +1,8 @@
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
-.png
+
+# figures of the reports (kept locally, they are inside the PDFs)
+*.png
+# except the figures shown in the main README
+!dataset/*.png
