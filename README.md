@@ -10,6 +10,9 @@ so that the architectures can be compared directly.
 | Logistic regression (TF-IDF) | [linear/](linear/) | 0.589 | 0.638 |
 | MLP (TF-IDF + SVD) | [mlp/](mlp/) | 0.557 | 0.611 |
 | MLP (GloVe centroids) | [mlp/](mlp/) | 0.597 | 0.679 |
+| BiGRU + self-attention (GloVe) | [rnn/](rnn/) | **0.632** | **0.716** |
+| Residual CNN (GloVe) | [cnn/](cnn/) | 0.630 | 0.712 |
+| Residual CNN + char embeddings | [cnn/](cnn/) | 0.621 | 0.707 |
 
 Hyperparameters are always selected on the validation set; test scores are computed once, at the end.
 
